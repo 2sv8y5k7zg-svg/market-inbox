@@ -1,51 +1,48 @@
-작성 시각(KST): 2026-11-28 07:29 KST
-미국 거래일: 2026-11-27
+작성 시각(KST): 2026-12-01 07:27 KST
+미국 거래일: 2026-11-30
 상태: 축약
 
 # 미국 정규장 마감 사실 보고서
 
-정규장 조기 마감: 2026-11-27 13:00 EST / 2026-11-28 03:00 KST. 전일 대비 기준은 추수감사절 직전 거래일인 11월 25일. 출처: NYSE https://www.nyse.com/trade/hours-calendars 및 AP https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2
-이하 원문 확인 시각: 2026-11-28 07:29 KST.
+기준: 2026-11-30 16:00 EST (2026-12-01 06:00 KST). 모든 아래 자료 조회 시각: 2026-12-01 07:27 KST. 미국 동부 표준시 UTC-5, 한국 UTC+9.
 
 ## 1. 주요 지수
-| 지수 | 종가 | 전 거래일 대비 | 출처 |
-|---|---:|---:|---|
-| S&P 500 | 7,297.49 | +1.60% | AP, Portfolio Terminal |
-| 나스닥 종합 | 24,129.50 | +2.31% | AP(+2.3% 반올림), Portfolio Terminal |
-| SOX | 9,186.71 | +4.69% | YCharts, Tallac Options |
+| 지표 | 확정 종가 | 전일 대비 | 참고 마감 표기 |
+|---|---|---|---|
+| S&P 500 | 미확인 | 미확인 | 7,344.73 / +0.65% |
+| 나스닥 종합 | 미확인 | +1.45% (두 출처 일치) | 24,479.21 |
+| SOX | 미확인 | 미확인 | 원천 간 불일치 |
 
-- AP: https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2
-- Portfolio Terminal: https://portfolio-terminal.com/markets/stock-market-close/november-27-2026
-- YCharts: https://ycharts.com/indices/%5ESOX/level
-- Tallac Options: https://www.tallacoptions.com/Indices/SOX
-- 보도 및 시세 제공처 간 대조 완료. 지수 산출기관의 확정 원자료 직접 검증은 미완료.
+- Portfolio Terminal: https://portfolio-terminal.com/markets/stock-market-close/november-30-2026
+- WSJ: https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues (나스닥 등락률 대조).
+- 24/7 Wall St의 마감 등락률은 위 자료와 불일치: https://247wallst.com/cards/risk-appetite-came-roaring-back-on-the-last-day-of-november-gspc-market-bell-01m8q4atrn1ey29c6ex5dbxwpv
+- SOX: Investing.com 지역별 역사 데이터 불일치. https://nl.investing.com/indices/phlx-semiconductor-historical-data 및 https://ph.investing.com/indices/phlx-semiconductor-historical-data
+- 산출기관 확정 원자료 미확보.
 
-## 2. 미국 10년물 국채금리 및 VIX
-- 10년물 실제 거래 종가: 미확인. Portfolio Terminal 보도 마감값 4.932%, AP 보도값 4.94%, IBD 보도값 4.93%. 관측 시각 및 동일 기준 여부 미확인.
-- 미 재무부 당일 CMT 공표값: 미확인(조회 표에 11월 27일 행 없음).
-- VIX: Portfolio Terminal 마감 표기 24.06. Cboe 공식 확정 종가 미확인. FRED 최신 표시 관측일은 11월 26일로 대상일과 달라 대체하지 않음.
-- 출처: https://portfolio-terminal.com/markets/stock-market-close/november-27-2026
-- AP: https://apnews.com/article/c7ef10c1dbc5fa09668bd4fe0729c613
-- IBD: https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-stock-anthropic-spacex-tesla/
-- 미 재무부: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611
-- FRED: https://fred.stlouisfed.org/series/VIXCLS
+## 2. 국채금리 및 VIX
+- 미국 10년물 실제 거래 종가: 미확인. 미 재무부 공식 일별 CMT 공표값 4.93% (11월 30일, 15:30 EST 전후 호가 기반 공식 산출값, 실제 거래 종가 아님). 출처: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611
+- VIX 확정 종가: 미확인. Portfolio Terminal 마감 표기 22.04, 독립 대조 미완료. https://portfolio-terminal.com/markets/stock-market-close/november-30-2026
 
-## 3. 하이일드 OAS
-- 최신 공개 관측일: 2026-11-26 (FRED 표시 기준).
-- 갱신: 2026-11-27 11:46 CST / 2026-11-28 02:46 KST.
-- 수치: 원문에서 확인 가능. 공개 재배포 제한이 명시된 자료이므로 저장소에는 수치를 전재하지 않음.
+## 3. ICE BofA US High Yield OAS
+- 최신 관측일: 2026-11-27. 값은 원문에서 확인 가능하며 공개 재배포 제한으로 저장소에는 미기재.
 - 출처: ICE Data Indices / FRED https://fred.stlouisfed.org/series/BAMLH0A0HYM2
 
 ## 4. 장후 주요 소식
-실제 사건 발표 시각과 직접 원문을 검증한 신규 소식 미확보. 미확인.
+- Rubrik: 회계연도 3분기 실적 발표. 실제 발표 분 단위 시각 미확인; 회사의 사전 공지는 정규장 종료 후 발표로 명시. 출처: https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx
+- 발표 일정 근거: https://ir.rubrik.com/news-events/press-releases/news-details/2026/Rubrik-to-Report-Third-Quarter-Fiscal-2027-Financial-Results-on-November-30-2026/default.aspx
+- 추가 검증된 장후 소식 미확보.
 
 ## 5. 향후 24시간 공식 일정
-대상: 2026-11-28 07:29 ~ 11-29 07:29 KST (11-27 17:29 ~ 11-28 17:29 EST).
-- BEA, BLS, 연준 이사회 공식 일정표에서 대상 시간대 주요 발표·연설 확인되지 않음.
-- 기타 기관 및 기업 IR 실적 일정: 미확인.
-- BEA https://www.bea.gov/news/schedule
-- BLS https://www.bls.gov/schedule/2026/11_sched.htm
-- 연준 https://www.federalreserve.gov/newsevents/2026-november.htm
+범위: 2026-12-01 07:27 ~ 2026-12-02 07:27 KST.
 
-## 검증 상태
-국채 및 VIX 확정 종가, 장후 신규 소식, 기업 실적 일정 검증 미완료. OAS 수치 공개 전재 생략. 미확인 수치 추정·역산 없음.
+| 일정 | 현지 EST | KST | 공식 출처 |
+|---|---|---|---|
+| ISM 제조업 PMI | 12-01 10:00 | 12-02 00:00 | https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar |
+| 연준 보먼 감독 부의장 하원 금융서비스위원회 증언 | 12-01 10:00 | 12-02 00:00 | https://www.federalreserve.gov/newsevents/2026-december.htm |
+| 연준 CP 기업어음 통계 | 12-01 13:00 | 12-02 03:00 | https://www.federalreserve.gov/newsevents/2026-december.htm |
+| 연준 G.5 환율 및 H.15 금리 통계 | 12-01 16:15 | 12-02 06:15 | https://www.federalreserve.gov/newsevents/2026-december.htm |
+
+기업 실적 및 기타 경제지표 공식 일정 미확인.
+
+## 6. 검증 상태
+지수 확정 종가, SOX, VIX, 실제 국채 거래 종가, 장후 소식 및 기업 일정 검증 부족으로 축약. 결측치 추정·역산 없음.
