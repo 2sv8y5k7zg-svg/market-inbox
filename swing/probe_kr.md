@@ -1,7 +1,7 @@
-조달 진단 2026-12-02 19:04 KST (kr, 상태 정상)
+조달 진단 2026-12-04 15:48 KST (kr, 상태 정상)
 
 - 네이버 업종 목록: 79행, 열 ['changeRate', 'fallCount', 'name', 'no', 'riseCount', 'steadyCount', 'totalCount']
-- 네이버 업종 상세: 전기장비: 35행, 열 ['accumulatedTradingValue', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl']
+- 네이버 업종 상세: 가정용기기와용품: 20행, 열 ['accumulatedTradingValue', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl']
 - 한국 업종: 네이버 사용
 - 네이버 시총 순위 KOSPI: 100행, 열 ['accumulatedTradingValue', 'accumulatedTradingValueKrwHangeul', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl', 'fluctuationsRatio', 'itemCode', 'itemLogoPngUrl']
 - 한국 순위 KOSPI: 네이버 사용
