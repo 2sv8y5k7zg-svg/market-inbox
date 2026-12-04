@@ -1,4 +1,4 @@
-조달 진단 2026-12-04 15:48 KST (kr, 상태 정상)
+조달 진단 2026-12-05 01:21 KST (kr, 상태 정상)
 
 - 네이버 업종 목록: 79행, 열 ['changeRate', 'fallCount', 'name', 'no', 'riseCount', 'steadyCount', 'totalCount']
 - 네이버 업종 상세: 가정용기기와용품: 20행, 열 ['accumulatedTradingValue', 'accumulatedTradingValueRaw', 'accumulatedTradingVolume', 'accumulatedTradingVolumeRaw', 'closePrice', 'closePriceRaw', 'compareToPreviousClosePrice', 'compareToPreviousClosePriceRaw', 'compareToPreviousPrice', 'endUrl']
